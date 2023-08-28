@@ -1,3 +1,9 @@
+![BEON LOGO](https://beon.studio/blog/wp-content/themes/twentybeon/app/images/beon-purple.png)
+
+# PHP Live Coding Challenge
+
+Before joining the live coding challenge, you should have set up the local environment for the application.
+
 ## Getting started
 
 Requirements:
@@ -5,7 +11,17 @@ Requirements:
 
 After installing docker run: `cat getting_started.sh | bash` from your CLI.
 
-### Key commands:
+We recommend that you also read the code so that you are not caught off guard.
+
+## What does the live coding looks like?
+
+The live coding session will be more like a pair programming exercise, we will request you to implement a feature, solve bugs or give code advice. You will be able to use Google and any documentation that can help you. Instructions will be provided in the live coding session.
+
+## Extra details
+
+To add the phone validation feature you should use the following API: https://numverify.com/documentation considering US numbers.
+
+## Key commands:
 
 * Run all tests: `./vendor/bin/sail test`
 * Proxy phpunit: `./vendor/bin/sail phpunit tests/Unit/ExampleTest.php`
@@ -15,6 +31,6 @@ After installing docker run: `cat getting_started.sh | bash` from your CLI.
 * Shutdown containers: `./vendor/bin/sail stop`
 * Shutdown and remove containers: `./vendor/bin/sail down`
 
-### Having trouble?
+## Having trouble?
 
 Check the [documentation](https://laravel.com/docs/10.x#laravel-and-docker) for more info on running laravel on docker.
