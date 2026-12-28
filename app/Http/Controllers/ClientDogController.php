@@ -19,7 +19,7 @@ class ClientDogController extends Controller
      */
     public function index(Client $client): Collection
     {
-        return $client->dogs();
+        return $client->dogs;
     }
 
     /**

@@ -53,7 +53,7 @@ class ClientController extends Controller
      */
     public function update(Request $request, Client $client): Client
     {
-        $client->update($this->getValidatedData($request));
+        $client->update($this->getValidatedData($request, $client));
 
         return $client;
     }
@@ -65,12 +65,12 @@ class ClientController extends Controller
      *
      * @return array
      */
-    private function getValidatedData(Request $request): array
+    private function getValidatedData(Request $request, Client $client = null): array
     {
         return $request->validate([
             'username' => [
-                ...($request->isMethod('PATCH') ? ['required'] : []),
-                'unique:clients',
+                ...(!$request->isMethod('PATCH') ? ['required'] : []),
+                $client ? 'unique:clients,username,' . $client->id : '',
                 'max:50',
             ],
             'name' => [
